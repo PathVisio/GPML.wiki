@@ -10,3 +10,36 @@
   * Complexes - e.g. add Xref for Group element
   * Multi-species - e.g. add Organism element to data node elements
   * Annotation elements for pathway, data node, interaction, group, shape
+
+
+## 2020-11-26
+
+* Upload GPML2013a-doc.xsd
+* Upload GPML2021.xsd (copy of GPML2013a-doc.xsd)
+* step-by-step process:
+
+1. create issue for the change you make, close issue with commit (fix #123)
+2. element and property naming convention
+3. cleaning up literature reference
+```
+<Citation idGPML="c00" url="https://pubmed.ncbi.nlm.nih.gov/31226023/">
+	<Xref identifier="31226023" datasource="PubMed"/>
+</Citation>
+```
+4. adding Annotation element
+```
+<Annotation idGPML="abc" name="disease pathway">
+	<Xref id entifier="PW:0000013" datasource="Pathway Ontology"/>
+</Annotation>
+```
+5. renaming graphId
+```
+id
+gpmlId
+idGPML
+gpml_id
+```
+
+6. allowed groups to have Xrefs
+7. add author element for pathways (0...unbound number of authors)
+8. 
