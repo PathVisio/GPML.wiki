@@ -43,3 +43,19 @@ gpml_id
 6. allowed groups to have Xrefs
 7. add author element for pathways (0...unbound number of authors)
 8. 
+
+
+## 2020-12-02
+* Went over questions and discussion points for GPML 2021
+* Resolved some issues including: property renaming, improving modularity (e.g. adding LineStyleAttributes, separating Point and Anchor from GraphicalLine/Interactions)
+* Some issues still to be discussed with group: 
+1. Renaming properties
+2. Pathway property "version/revision"
+3. Allowing customized border and label color
+4. How to visually represent and store lines like elbow 
+5. Supporting custom shapes or background images
+6. Should Interactions and GraphicalLine have labels? 
+7. To keep fontStrikeThru, InfoBox, Legend? 
+8. How is “type”  used for Interaction / GraphicalLine 
+9. Should label element have Xref instead of href?
+10. Where and how should graphID be added? 
